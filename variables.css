@@ -1,0 +1,21 @@
+:root{
+  /* COLORES */
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --text: #1f2937;
+
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+
+  --border: #cbd5e1;
+
+  --error: #dc2626;
+  --success: #16a34a;
+
+  /* UI */
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+  /* TIPOGRAFÍA */
+  --font: system-ui;
+}
